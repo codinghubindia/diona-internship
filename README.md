@@ -52,7 +52,7 @@ The development of these applications was significantly supported by an AI assis
 The fully narrated walkthrough demonstration videos are located in the `videos/` directory:
 
 ### Worker Progress Report
-<video src="./videos/vid1.mp4" autoplay loop muted playsinline width="100%"></video>
+<video src="https://github.com/codinghubindia/diona-internship/raw/main/videos/vid1.mp4" autoplay loop muted playsinline controls width="100%"></video>
 
 ### Medical & Travel Expense Request
-<video src="./videos/vid2.mp4" autoplay loop muted playsinline width="100%"></video>
+<video src="https://github.com/codinghubindia/diona-internship/raw/main/videos/vid2.mp4" autoplay loop muted playsinline controls width="100%"></video>
