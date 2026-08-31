@@ -18,7 +18,6 @@ A dynamic, web-based implementation of the Medical & Travel Expense Request PDF.
 - HTML
 - CSS
 - Vanilla JavaScript
-- JSON
 
 ## Features
 - Data-driven document generation from JSON architectures.
@@ -53,7 +52,7 @@ The development of these applications was significantly supported by an AI assis
 The fully narrated walkthrough demonstration videos are located in the `videos/` directory:
 
 ### Worker Progress Report
-<video src="videos/vid1.mp4" controls autoplay loop muted playsinline width="100%"></video>
+<video src="https://raw.githubusercontent.com/codinghubindia/diona-internship/main/videos/vid1.mp4" controls autoplay loop muted playsinline width="100%"></video>
 
 ### Medical & Travel Expense Request
-<video src="videos/vid2.mp4" controls autoplay loop muted playsinline width="100%"></video>
+<video src="https://raw.githubusercontent.com/codinghubindia/diona-internship/main/videos/vid2.mp4" controls autoplay loop muted playsinline width="100%"></video>
