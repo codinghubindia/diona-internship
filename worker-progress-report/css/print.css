@@ -1,0 +1,38 @@
+/* print.css */
+@page {
+    size: Letter;
+    margin: 0;
+}
+
+@media print {
+    body {
+        margin: 0;
+        padding: 0;
+        background: white;
+    }
+
+    .app-controls {
+        display: none !important;
+    }
+    
+    #document-container {
+        padding: 0 !important;
+        gap: 0 !important;
+    }
+
+    .pdf-page {
+        width: 8.5in;
+        height: 11in;
+        box-shadow: none;
+        break-after: page;
+        page-break-after: always;
+        overflow: hidden;
+    }
+
+    .pdf-page:last-child {
+        break-after: auto;
+        page-break-after: auto;
+    }
+
+    /* Adjust any colors if needed for print, but WCB usually allows color */
+}

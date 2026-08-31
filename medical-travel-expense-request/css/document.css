@@ -1,0 +1,292 @@
+/* document.css */
+.pdf-page {
+    width: var(--page-width);
+    height: var(--page-height);
+    background: white;
+    position: relative;
+    overflow: hidden;
+    padding: var(--page-padding);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.page-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    height: 100%;
+    max-height: 100%;
+    overflow: hidden; /* Prevent visual overflow */
+    padding-bottom: 60px; /* Space for the absolute footer */
+}
+
+/* Header Area */
+.doc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+}
+
+.header-logo {
+    width: 230px; /* Adjusted slightly smaller */
+}
+
+.header-logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.header-address {
+    font-size: 9pt;
+    line-height: 1.2;
+    margin-left: 20px;
+    flex: 1;
+}
+
+.header-meta {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.header-title {
+    font-size: 14.5pt;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-family: var(--font-sans);
+}
+
+.header-boxes {
+    display: flex;
+    gap: 8px;
+}
+
+.claim-box, .wp-box {
+    border: 2px solid black;
+    padding: 3px 6px;
+    font-size: 10pt;
+}
+
+/* Typography and Spacing */
+.intro-text {
+    font-family: var(--font-serif);
+    font-size: 11pt;
+    margin-bottom: 10px;
+}
+
+.worker-name {
+    color: #104e8b; /* WCB Blue-ish */
+}
+
+h2 {
+    font-size: 12.5pt;
+    font-family: var(--font-serif);
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 14px;
+}
+
+.form-box {
+    border: 1px solid black;
+    padding: 4px 8px;
+    margin-bottom: 5px;
+    position: relative;
+}
+
+.box-label {
+    font-size: 9pt;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.flex-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
+
+/* Checkboxes */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.checkbox {
+    width: 13px;
+    height: 13px;
+    border: 1px solid black;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1;
+    margin-top: 2px;
+}
+
+.checkbox.checked::after {
+    content: "✔";
+    font-size: 14px;
+    line-height: 1;
+}
+
+/* Underlined Inputs */
+.field-line {
+    display: inline-block;
+    position: relative;
+    margin-left: 10px;
+    vertical-align: bottom;
+}
+
+.field-line-value {
+    min-width: 100px;
+    text-align: center;
+    border-bottom: 1px solid black;
+    color: #104e8b;
+    padding: 0 5px;
+    min-height: 1.2em;
+    font-family: var(--font-serif);
+    white-space: nowrap;
+}
+
+.field-line-label {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 8pt;
+    margin-top: 2px;
+}
+
+/* Specific Section Adjustments */
+.grid-2col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.grid-3col {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.8fr;
+    gap: 10px;
+}
+.grid-4col {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.pain-scale {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.pain-numbers {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.contact-row {
+    display: flex;
+    align-items: flex-end;
+    margin: 6px 0;
+}
+
+.plain-text-box {
+    border: 1px solid black;
+    min-height: 40px;
+    padding: 6px 8px;
+    font-family: var(--font-serif);
+    color: #104e8b;
+}
+
+/* Footer */
+.page-footer {
+    position: absolute;
+    bottom: var(--page-padding);
+    left: var(--page-padding);
+    right: var(--page-padding);
+    display: flex;
+    justify-content: space-between;
+    font-size: 9pt;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+.page-content-wrapper {
+    flex-grow: 1;
+    overflow: hidden; /* To prevent true overflow in fixed page */
+}
+
+/* Table Styles for Exercise 2 */
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-bottom: 15px; 
+    table-layout: fixed; 
+}
+th, td { 
+    border: 1.5px solid black; 
+    padding: 2px 4px; 
+    text-align: left; 
+    vertical-align: top; 
+    word-wrap: break-word; 
+}
+th { 
+    font-weight: normal; 
+    font-size: 9pt; 
+    font-family: var(--font-serif); 
+    color: black; 
+    line-height: 1.2; 
+}
+td { 
+    color: #104e8b; 
+    font-family: var(--font-serif); 
+    font-size: 9.5pt; 
+    line-height: 1.2; 
+}
+
+.privacy-notice { 
+    display: flex; 
+    align-items: flex-start; 
+    gap: 8px; 
+    margin-top: 15px; 
+    line-height: 1.4; 
+    font-size: 11pt; 
+    font-family: var(--font-serif); 
+    color: black; 
+}
+.privacy-notice a { color: #0066cc; text-decoration: underline; }
+.note-text { 
+    font-size: 10pt; 
+    font-family: var(--font-serif); 
+    margin-bottom: 8px; 
+    line-height: 1.3; 
+    color: black; 
+}
