@@ -27,7 +27,7 @@ A dynamic, web-based implementation of the Medical & Travel Expense Request PDF.
 - Print-ready Letter-sized (8.5x11) pages.
 - Native Browser PDF printing without clipping or layout breaking.
 - Dynamic tables capable of expanding correctly.
-- Strict visual fidelity leveraging the supplied WCB logo asset and custom CSS.
+- Strict visual fidelity leveraging custom CSS.
 
 ## Running the Projects
 Since these applications are completely client-side and rely heavily on local data variable architectures rather than backend APIs, they can be tested incredibly easily:
