@@ -4,11 +4,13 @@
 
 ### Worker Progress Report
 Path: `worker-progress-report/`
+Deployed Link: [https://workerprogressreport.netlify.app/](https://workerprogressreport.netlify.app/)
 
 A dynamic, web-based implementation of the Worker Progress Report PDF. It features pixel-perfect layout cloning, dynamic data-driven generation, and an automated semantic page pagination engine that ensures elements never break inappropriately across pages.
 
 ### Medical & Travel Expense Request
 Path: `medical-travel-expense-request/`
+Deployed Link: [https://medicaltravelexpenserequest.netlify.app/](https://medicaltravelexpenserequest.netlify.app/)
 
 A dynamic, web-based implementation of the Medical & Travel Expense Request PDF. It utilizes the same scalable architecture as the Worker Progress Report, adapted seamlessly to dynamically populate extensive tables and automatically paginate the rows across required pages while meticulously adhering to the strict visual layout and typography guidelines of the original reference document.
 
@@ -48,6 +50,6 @@ The development of these applications was significantly supported by an AI assis
 - `medical-travel-expense-request/prompts/ai-prompt-history.md`
 
 ## Videos
-The fully narrated walkthrough demonstration videos are intended to be placed directly in the following locations before the final submission:
-- `videos/worker-progress-report.mp4`
-- `videos/medical-travel-expense-request.mp4`
+The fully narrated walkthrough demonstration videos are located in the `videos/` directory:
+- `videos/vid1.mp4` (Worker Progress Report)
+- `videos/vid2.mp4` (Medical & Travel Expense Request)
