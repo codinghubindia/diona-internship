@@ -17,7 +17,7 @@ A dynamic, web-based implementation of the Medical & Travel Expense Request PDF.
 ## Tech Stack
 - HTML
 - CSS
-- Vanilla JavaScript
+- JavaScript
 
 ## Features
 - Data-driven document generation from JSON architectures.
